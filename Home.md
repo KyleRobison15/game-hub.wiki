@@ -1,3 +1,8 @@
+# Note on the Author
+Kyle Robison is currently a Full Stack Software Engineer at Edward Jones.  He has over 2 years of production experience as a Full Stack Dev utilizing many important industry technologies, but is most well versed creating APIs and backend microservices using Java, Spring and REST, and developing front end user interfaces with Javascript/Typescript and React. For a more in depth look at Kyle Robison's experience you can visit his LinkedIn profile here: [https://www.linkedin.com/in/kyle-robison/](https://www.linkedin.com/in/kyle-robison/)
+
+
+
 # Background
 This is an educational project that I created by following the "React 18 for Beginners" course on www.codewithmosh.com.  Before completing this course I had about 6 months of experience with React, but it was a bit outdated as many React development best practices have evolved since the time I first learned React.  The course was an excellent refresher on React fundamentals, but more than anything, it was a great guide for adding several modern React features and best practices to my toolbox as a Full Time Developer.
 
@@ -7,6 +12,3 @@ GameHub is a simple, yet elegant web application for browsing video games.  It i
 To build this UI, I utilized React and Typescript along with Chakra UI to create a clean and consistent feel, and to gain practice implementing a third party component library. Enjoy!
 
 For an in depth overview of ALL the key technologies I used and the key concepts I learned while creating this UI,  please take a look at the other pages in this Wiki.
-
-# Note on the Author
-Kyle Robison is currently a Full Stack Software Engineer at Edward Jones.  He has over 2 years of production experience as a Full Stack Dev utilizing many important industry technologies, but is most well versed creating APIs and backend microservices using Java, Spring and REST, and developing front end user interfaces with Javascript/Typescript and React.
