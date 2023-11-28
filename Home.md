@@ -12,16 +12,23 @@ To build this UI, I utilized React and Typescript along with Chakra UI to create
 # Lessons Learned
 Here are some of the most important new concepts I learned by creating this educational project:
 
-### Use Effect Hook - Cleanup
+* Use Effect Hook - Cleanup
 
-### Axios .then() and .catch() functions vs async/await
+* Axios .then() and .catch() functions vs async/await
 
-### Creating Custom Hooks
+* Creating Custom Hooks
 
-### Extracting a Reusable HTTP Service
+* Extracting a Reusable HTTP Service
 
-### Using Third Party Component Libraries
+* Using Third Party Component Libraries
 
-### Connecting to a Third Party API
+* Connecting to a Third Party API
 
-### Schema Based Form Validation with Zod
+* Schema Based Form Validation with Zod
+
+# Technologies Used
+* React 18
+* Typescript
+* Vite
+* Chakra UI
+* Axios
