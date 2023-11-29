@@ -14,6 +14,10 @@ Here are some of the most important new concepts I learned by creating this educ
 
 * Use Effect Hook - Cleanup
 
+* The Query Object Pattern
+
+* Methods for managing Form State
+
 * Axios .then() and .catch() functions vs async/await
 
 * Creating Custom Hooks
